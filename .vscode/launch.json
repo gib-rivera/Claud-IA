@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MainApp",
+            "request": "launch",
+            "mainClass": "claudia.ui.MainApp",
+            "projectName": "CLAUDIA_5e29d4ec"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "claudia.Main",
+            "projectName": "CLAUDIA_5e29d4ec"
+        },
+        {
+            "type": "java",
+            "name": "CLAUD IA GUI",
+            "request": "launch",
+            "mainClass": "claudia.ui.MainApp",
+            "vmArgs": "--module-path ${env:LOCALAPPDATA}/ClaudIA/javafx-sdk-23.0.2/lib --add-modules javafx.controls,javafx.graphics",
+            "classPaths": [
+                "${env:LOCALAPPDATA}/ClaudIA/richtextfx/*"
+            ],
+            "projectName": "CLAUD IA",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "CLAUD IA CLI",
+            "request": "launch",
+            "mainClass": "claudia.Main",
+            "projectName": "CLAUD IA",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

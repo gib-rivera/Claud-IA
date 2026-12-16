@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "${env:LOCALAPPDATA}/ClaudIA/out",
+    "java.project.referencedLibraries": [
+        "${env:LOCALAPPDATA}/ClaudIA/javafx-sdk-23.0.2/lib/**/*.jar",
+        "${env:LOCALAPPDATA}/ClaudIA/richtextfx/*.jar"
+    ],
+    "java.inlayHints.parameterNames.enabled": "none",
+    "java.configuration.updateBuildConfiguration": "automatic"
+}
